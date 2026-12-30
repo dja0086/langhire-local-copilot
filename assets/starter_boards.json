@@ -1,0 +1,1644 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-30T18:22:53.928Z",
+  "boards": [
+    {
+      "adapter": "ashby",
+      "boardSlug": "1password",
+      "displayName": "1Password",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "adyen",
+      "displayName": "Adyen",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "affirm",
+      "displayName": "Affirm",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "aftership",
+      "displayName": "AfterShip",
+      "category": "Logistics"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "airbnb",
+      "displayName": "Airbnb",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "airbyte",
+      "displayName": "Airbyte",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "airtable",
+      "displayName": "Airtable",
+      "category": "Productivity"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "algolia",
+      "displayName": "Algolia",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "alloy",
+      "displayName": "Alloy",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "andurilindustries",
+      "displayName": "Anduril",
+      "category": "Defense & Robotics"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "anthropic",
+      "displayName": "Anthropic",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "archer",
+      "displayName": "Archer Aviation",
+      "category": "Aerospace"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "asana",
+      "displayName": "Asana",
+      "category": "Productivity"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "ashby",
+      "displayName": "Ashby",
+      "category": "HR & Payroll"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "assemblyai",
+      "displayName": "AssemblyAI",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "astranis",
+      "displayName": "Astranis",
+      "category": "Aerospace"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "astronomer",
+      "displayName": "Astronomer",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "attentive",
+      "displayName": "Attentive",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "attio",
+      "displayName": "Attio",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "axonius",
+      "displayName": "Axonius",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "bandwidth",
+      "displayName": "Bandwidth",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "baseten",
+      "displayName": "Baseten",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "betterment",
+      "displayName": "Betterment",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "bitwarden",
+      "displayName": "Bitwarden",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "boxinc",
+      "displayName": "Box",
+      "category": "Productivity"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "braintrust",
+      "displayName": "Braintrust",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "brave",
+      "displayName": "Brave",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "braze",
+      "displayName": "Braze",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "brex",
+      "displayName": "Brex",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "brilliant",
+      "displayName": "Brilliant",
+      "category": "EdTech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "bugcrowd",
+      "displayName": "Bugcrowd",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "buildkite",
+      "displayName": "Buildkite",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "c3iot",
+      "displayName": "C3.ai",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "calendly",
+      "displayName": "Calendly",
+      "category": "Productivity"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "calm",
+      "displayName": "Calm",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "carta",
+      "displayName": "Carta",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "celonis",
+      "displayName": "Celonis",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "cerebras",
+      "displayName": "Cerebras",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "chainguard",
+      "displayName": "Chainguard",
+      "category": "Security"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "checkly",
+      "displayName": "Checkly",
+      "category": "Observability"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "checkr",
+      "displayName": "Checkr",
+      "category": "HR & Payroll"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "chime",
+      "displayName": "Chime",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "circleci",
+      "displayName": "CircleCI",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "clerk",
+      "displayName": "Clerk",
+      "category": "Security"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "clickhouse",
+      "displayName": "ClickHouse",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "cloudflare",
+      "displayName": "Cloudflare",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "cockroachlabs",
+      "displayName": "Cockroach Labs",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "coder",
+      "displayName": "Coder",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "coderabbit",
+      "displayName": "CodeRabbit",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "cognition",
+      "displayName": "Cognition",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "cohere",
+      "displayName": "Cohere",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "coinbase",
+      "displayName": "Coinbase",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "collibra",
+      "displayName": "Collibra",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "column",
+      "displayName": "Column",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "commvault",
+      "displayName": "Commvault",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "consensys",
+      "displayName": "Consensys",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "contentful",
+      "displayName": "Contentful",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "coreweave",
+      "displayName": "CoreWeave",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "coupa",
+      "displayName": "Coupa",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "cresta",
+      "displayName": "Cresta",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "cultureamp",
+      "displayName": "Culture Amp",
+      "category": "HR & Payroll"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "customerio",
+      "displayName": "Customer.io",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "databricks",
+      "displayName": "Databricks",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "datadog",
+      "displayName": "Datadog",
+      "category": "Observability"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "decagon",
+      "displayName": "Decagon",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "deliveroo",
+      "displayName": "Deliveroo",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "depot",
+      "displayName": "Depot",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "descope",
+      "displayName": "Descope",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "descript",
+      "displayName": "Descript",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "dialpad",
+      "displayName": "Dialpad",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "discord",
+      "displayName": "Discord",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "doppler",
+      "displayName": "Doppler",
+      "category": "Security"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "dosu",
+      "displayName": "Dosu",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "drata",
+      "displayName": "Drata",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "dremio",
+      "displayName": "Dremio",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "dropbox",
+      "displayName": "Dropbox",
+      "category": "Productivity"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "duolingo",
+      "displayName": "Duolingo",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "e2b",
+      "displayName": "E2B",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "elastic",
+      "displayName": "Elastic",
+      "category": "Observability"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "elevenlabs",
+      "displayName": "ElevenLabs",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "endorlabs",
+      "displayName": "Endor Labs",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "epicgames",
+      "displayName": "Epic Games",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "eqbank",
+      "displayName": "EQ Bank",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "exa",
+      "displayName": "Exa",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "faire",
+      "displayName": "Faire",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "fastly",
+      "displayName": "Fastly",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "fig",
+      "displayName": "Fig",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "figma",
+      "displayName": "Figma",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "figureai",
+      "displayName": "Figure AI",
+      "category": "Robotics"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "finch",
+      "displayName": "Finch",
+      "category": "HR & Payroll"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "finch",
+      "displayName": "Finch",
+      "category": "HR & Payroll"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "fireblocks",
+      "displayName": "Fireblocks",
+      "category": "Security"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "firecrawl",
+      "displayName": "Firecrawl",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "fireworks",
+      "displayName": "Fireworks AI",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "fivetran",
+      "displayName": "Fivetran",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "flexport",
+      "displayName": "Flexport",
+      "category": "Logistics"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "fly",
+      "displayName": "Fly",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "gamma",
+      "displayName": "Gamma",
+      "category": "Productivity"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "gemini",
+      "displayName": "Gemini",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "gitlab",
+      "displayName": "GitLab",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "gleanwork",
+      "displayName": "Glean",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "gocardless",
+      "displayName": "GoCardless",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "grafanalabs",
+      "displayName": "Grafana Labs",
+      "category": "Observability"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "greenhouse",
+      "displayName": "Greenhouse",
+      "category": "HR & Payroll"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "greenlight",
+      "displayName": "Greenlight",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "greptile",
+      "displayName": "Greptile",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "guild",
+      "displayName": "Guild",
+      "category": "EdTech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "gusto",
+      "displayName": "Gusto",
+      "category": "HR & Payroll"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "harvey",
+      "displayName": "Harvey",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "hex",
+      "displayName": "Hex",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "hightouch",
+      "displayName": "Hightouch",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "honeycomb",
+      "displayName": "Honeycomb",
+      "category": "Observability"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "imply",
+      "displayName": "Imply",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "incident",
+      "displayName": "incident.io",
+      "category": "Observability"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "includedhealth",
+      "displayName": "Included Health",
+      "category": "HealthTech"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "infisical",
+      "displayName": "Infisical",
+      "category": "Security"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "inkeep",
+      "displayName": "Inkeep",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "inngest",
+      "displayName": "Inngest",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "instacart",
+      "displayName": "Instacart",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "intercom",
+      "displayName": "Intercom",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "klaviyo",
+      "displayName": "Klaviyo",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "knock",
+      "displayName": "Knock",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "knock",
+      "displayName": "Knock",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "labelbox",
+      "displayName": "Labelbox",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "langchain",
+      "displayName": "LangChain",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "lattice",
+      "displayName": "Lattice",
+      "category": "HR & Payroll"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "launchdarkly",
+      "displayName": "LaunchDarkly",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "linear",
+      "displayName": "Linear",
+      "category": "Productivity"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "lithic",
+      "displayName": "Lithic",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "livekit",
+      "displayName": "LiveKit",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "llamaindex",
+      "displayName": "LlamaIndex",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "logrocket",
+      "displayName": "LogRocket",
+      "category": "Observability"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "lovable",
+      "displayName": "Lovable",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "lucidmotors",
+      "displayName": "Lucid",
+      "category": "Mobility"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "lyft",
+      "displayName": "Lyft",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "magic",
+      "displayName": "Magic",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "make",
+      "displayName": "Make",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "materialize",
+      "displayName": "Materialize",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "matillion",
+      "displayName": "Matillion",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "mercury",
+      "displayName": "Mercury",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "merge",
+      "displayName": "Merge",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "minio",
+      "displayName": "MinIO",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "mintlify",
+      "displayName": "Mintlify",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "mixpanel",
+      "displayName": "Mixpanel",
+      "category": "Analytics"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "modal",
+      "displayName": "Modal",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "modernhealth",
+      "displayName": "Modern Health",
+      "category": "HealthTech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "mongodb",
+      "displayName": "MongoDB",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "monzo",
+      "displayName": "Monzo",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "motherduck",
+      "displayName": "MotherDuck",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "motive",
+      "displayName": "Motive",
+      "category": "IoT"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "mozilla",
+      "displayName": "Mozilla",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "neo4j",
+      "displayName": "Neo4j",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "neon",
+      "displayName": "Neon",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "neon",
+      "displayName": "Neon",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "netlify",
+      "displayName": "Netlify",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "netskope",
+      "displayName": "Netskope",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "newrelic",
+      "displayName": "New Relic",
+      "category": "Observability"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "nextdoor",
+      "displayName": "Nextdoor",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "notion",
+      "displayName": "Notion",
+      "category": "Productivity"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "nuro",
+      "displayName": "Nuro",
+      "category": "Robotics"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "okta",
+      "displayName": "Okta",
+      "category": "Security"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "omni",
+      "displayName": "Omni",
+      "category": "Analytics"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "opal",
+      "displayName": "Opal",
+      "category": "Security"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "openai",
+      "displayName": "OpenAI",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "orcasecurity",
+      "displayName": "Orca Security",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "oscar",
+      "displayName": "Oscar Health",
+      "category": "HealthTech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "oura",
+      "displayName": "Oura",
+      "category": "HealthTech"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "outreach",
+      "displayName": "Outreach",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "pagerduty",
+      "displayName": "PagerDuty",
+      "category": "Observability"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "palantir",
+      "displayName": "Palantir",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "parallel",
+      "displayName": "Parallel",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "partiful",
+      "displayName": "Partiful",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "patronus",
+      "displayName": "Patronus AI",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "peloton",
+      "displayName": "Peloton",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "pendo",
+      "displayName": "Pendo",
+      "category": "Analytics"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "perplexity",
+      "displayName": "Perplexity",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "pika",
+      "displayName": "Pika",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "pinecone",
+      "displayName": "Pinecone",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "pingcap",
+      "displayName": "PingCAP",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "pinterest",
+      "displayName": "Pinterest",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "plain",
+      "displayName": "Plain",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "planetscale",
+      "displayName": "PlanetScale",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "poolside",
+      "displayName": "Poolside",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "porter",
+      "displayName": "Porter",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "posthog",
+      "displayName": "PostHog",
+      "category": "Analytics"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "prefect",
+      "displayName": "Prefect",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "project44",
+      "displayName": "project44",
+      "category": "Logistics"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "prosper",
+      "displayName": "Prosper",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "proton",
+      "displayName": "Proton",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "pubnub",
+      "displayName": "PubNub",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "purestorage",
+      "displayName": "Pure Storage",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "pylon",
+      "displayName": "Pylon",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "railway",
+      "displayName": "Railway",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "ramp",
+      "displayName": "Ramp",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "ramp",
+      "displayName": "Ramp",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "reddit",
+      "displayName": "Reddit",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "redwoodmaterials",
+      "displayName": "Redwood Materials",
+      "category": "Climate"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "relativity",
+      "displayName": "Relativity Space",
+      "category": "Aerospace"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "render",
+      "displayName": "Render",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "replit",
+      "displayName": "Replit",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "resend",
+      "displayName": "Resend",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "revenuecat",
+      "displayName": "RevenueCat",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "rigetti",
+      "displayName": "Rigetti",
+      "category": "DeepTech"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "rillet",
+      "displayName": "Rillet",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "ro",
+      "displayName": "Ro",
+      "category": "HealthTech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "robinhood",
+      "displayName": "Robinhood",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "roblox",
+      "displayName": "Roblox",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "rubrik",
+      "displayName": "Rubrik",
+      "category": "Security"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "runway",
+      "displayName": "Runway",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "salesloft",
+      "displayName": "Salesloft",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "samsara",
+      "displayName": "Samsara",
+      "category": "IoT"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "sardine",
+      "displayName": "Sardine",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "scaleai",
+      "displayName": "Scale AI",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "semgrep",
+      "displayName": "Semgrep",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "sendbird",
+      "displayName": "Sendbird",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "sentry",
+      "displayName": "Sentry",
+      "category": "Observability"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "sequence",
+      "displayName": "Sequence",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "sierra",
+      "displayName": "Sierra",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "sigmacomputing",
+      "displayName": "Sigma Computing",
+      "category": "Analytics"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "singlestore",
+      "displayName": "SingleStore",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "smartsheet",
+      "displayName": "Smartsheet",
+      "category": "Productivity"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "snaplogic",
+      "displayName": "SnapLogic",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "snorkelai",
+      "displayName": "Snorkel AI",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "snowflake",
+      "displayName": "Snowflake",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "socket",
+      "displayName": "Socket",
+      "category": "Security"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "socket",
+      "displayName": "Socket",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "sofi",
+      "displayName": "SoFi",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "sonatype",
+      "displayName": "Sonatype",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "sourcegraph91",
+      "displayName": "Sourcegraph",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "spacex",
+      "displayName": "SpaceX",
+      "category": "Aerospace"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "speakeasy",
+      "displayName": "Speakeasy",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "squarespace",
+      "displayName": "Squarespace",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "stackblitz",
+      "displayName": "StackBlitz",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "starburst",
+      "displayName": "Starburst",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "stockx",
+      "displayName": "StockX",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "stripe",
+      "displayName": "Stripe",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "sumologic",
+      "displayName": "Sumo Logic",
+      "category": "Observability"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "suno",
+      "displayName": "Suno",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "supabase",
+      "displayName": "Supabase",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "synthesia",
+      "displayName": "Synthesia",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "sysdig",
+      "displayName": "Sysdig",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "tailscale",
+      "displayName": "Tailscale",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "tanium",
+      "displayName": "Tanium",
+      "category": "Security"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "temporal",
+      "displayName": "Temporal",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "tldraw",
+      "displayName": "tldraw",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "toast",
+      "displayName": "Toast",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "togetherai",
+      "displayName": "Together AI",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "tripadvisor",
+      "displayName": "Tripadvisor",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "truv",
+      "displayName": "Truv",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "twilio",
+      "displayName": "Twilio",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "twitch",
+      "displayName": "Twitch",
+      "category": "Consumer"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "unit",
+      "displayName": "Unit",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "unstructured",
+      "displayName": "Unstructured",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "vanta",
+      "displayName": "Vanta",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "vercel",
+      "displayName": "Vercel",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "verkada",
+      "displayName": "Verkada",
+      "category": "Security"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "vonage",
+      "displayName": "Vonage",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "warp",
+      "displayName": "Warp",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "watershed",
+      "displayName": "Watershed",
+      "category": "Climate"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "watershed",
+      "displayName": "Watershed",
+      "category": "Climate"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "waymo",
+      "displayName": "Waymo",
+      "category": "Robotics"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "wealthfront",
+      "displayName": "Wealthfront",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "webflow",
+      "displayName": "Webflow",
+      "category": "Design & DevTools"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "wise",
+      "displayName": "Wise",
+      "category": "Fintech"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "workato",
+      "displayName": "Workato",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "workos",
+      "displayName": "WorkOS",
+      "category": "Security"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "writer",
+      "displayName": "Writer",
+      "category": "Data & AI"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "yotpo",
+      "displayName": "Yotpo",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "yugabyte",
+      "displayName": "Yugabyte",
+      "category": "Infrastructure"
+    },
+    {
+      "adapter": "ashby",
+      "boardSlug": "zip",
+      "displayName": "Zip",
+      "category": "SaaS"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "zocdoc",
+      "displayName": "Zocdoc",
+      "category": "HealthTech"
+    },
+    {
+      "adapter": "lever",
+      "boardSlug": "zoox",
+      "displayName": "Zoox",
+      "category": "Robotics"
+    },
+    {
+      "adapter": "greenhouse",
+      "boardSlug": "zscaler",
+      "displayName": "Zscaler",
+      "category": "Security"
+    }
+  ]
+}

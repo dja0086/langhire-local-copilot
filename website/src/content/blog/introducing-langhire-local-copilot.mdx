@@ -1,0 +1,18 @@
+---
+title: "Introducing LangHire Local Co-Pilot (Chrome MV3)"
+description: "Why we built a local-first Chrome Side Panel extension with click-only LinkedIn capture, 273 public company job boards, and human-reviewed ATS form fill."
+date: 2026-12-30
+author: "LangHire Team"
+tags: ["chrome-extension", "mv3", "privacy", "local-first"]
+---
+
+LangHire Local Co-Pilot moves job search organization and repetitive ATS form fill directly into Chrome Side Panel without requiring a desktop daemon, cloud account, or telemetry.
+
+## Core Design Principles
+
+1. **Click-only LinkedIn capture:** LangHire requests temporary `activeTab` access only when you press `Alt+Shift+L` or right-click **Save Job to LangHire**. It never runs background LinkedIn scraping or reads session cookies.
+2. **273 verified public company boards:** Subscribe directly to public Greenhouse, Lever, and Ashby JSON endpoints and filter roles offline by keyword, location, and remote status.
+3. **Two-stage review-fill:** Stage A fills profile fields, attaches your stored PDF resume, and reuses saved Q&A answers deterministically inside Chrome. Optional Stage B drafts answers for unmapped screening questions using your own encrypted API key or local Ollama server, excluding contact details (email, phone, street address) from prompts.
+4. **Human-only submit:** Every filled field appears in the Side Panel review card. LangHire never clicks Submit automatically.
+
+Inspect the source code or download v0.1.0 on [GitHub](https://github.com/dja0086/langhire-local-copilot), or read the [Privacy Policy](/langhire-local-copilot/privacy/).

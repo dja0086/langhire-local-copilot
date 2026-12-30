@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install extension dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Typecheck extension & Node scripts
+        run: pnpm typecheck
+
+      - name: Build production MV3 extension
+        run: pnpm build
+
+      - name: Run manifest & unit test suites
+        run: pnpm test:manifest && pnpm test:unit
+
+      - name: Install Playwright Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Run two-pass Playwright Chromium MV3 E2E suite
+        run: xvfb-run --auto-servernum pnpm test:e2e
+
+      - name: Package & audit CWS ZIP
+        run: pnpm package:cws
+
+      - name: Build Astro website
+        run: |
+          pnpm --dir website install --frozen-lockfile
+          pnpm --dir website build
+
+      - name: Zero-telemetry static grep gate
+        run: |
+          ! grep -rnE 'googletagmanager|google-analytics\.com|cdn-cgi/rum|VITE_SENTRY_DSN|PUBLIC_GITHUB_TOKEN|GITHUB_TOKEN|\bli_at\b' dist/ website/dist/

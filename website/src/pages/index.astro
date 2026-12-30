@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StructuredData from '../components/StructuredData.astro';
+import Hero from '../components/Hero.astro';
+import HowItWorks from '../components/HowItWorks.astro';
+import FeaturesGrid from '../components/FeaturesGrid.astro';
+import ScreenshotShowcase from '../components/ScreenshotShowcase.astro';
+import DownloadSection from '../components/DownloadSection.astro';
+
+const softwareSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'LangHire Local Co-Pilot',
+  description: 'Local-first Chrome Manifest V3 extension that saves jobs on explicit click, follows public company job boards, and review-fills ATS applications without auto-submitting.',
+  applicationCategory: 'ProductivityApplication',
+  operatingSystem: 'Chrome (macOS, Windows, Linux)',
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'USD',
+  },
+  downloadUrl: 'https://github.com/dja0086/langhire-local-copilot/releases/latest',
+  softwareVersion: '0.1.0',
+  license: 'https://opensource.org/licenses/MIT',
+};
+---
+
+<BaseLayout
+  title="LangHire Local Co-Pilot - Local-First Chrome Extension for Job Applications"
+  description="Save LinkedIn jobs on explicit click, follow public company job boards, and review-fill external ATS applications locally in Chrome. Zero telemetry, encrypted API key vault, human-only submission."
+>
+  <StructuredData data={softwareSchema} />
+  <Hero />
+  <HowItWorks />
+  <FeaturesGrid />
+  <ScreenshotShowcase />
+  <DownloadSection />
+</BaseLayout>

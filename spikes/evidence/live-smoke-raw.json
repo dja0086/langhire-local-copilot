@@ -1,0 +1,387 @@
+{
+  "executedAt": "2026-12-30T21:28:28.686Z",
+  "atsSmokes": [
+    {
+      "name": "Standard Greenhouse (Adyen)",
+      "platform": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/7340032",
+      "pageInspection": {
+        "title": "Job Application for Account Manager at Adyen",
+        "hasCaptchaWidget": true,
+        "hasSignInWall": false,
+        "fileInputCount": 2,
+        "inputCount": 22
+      },
+      "probeSummary": [
+        {
+          "frameId": 0,
+          "eligible": true,
+          "hasFileInput": true,
+          "fieldCount": 8,
+          "sampleLabels": [
+            "First Name",
+            "Last Name",
+            "Email",
+            "Phone",
+            "Please, provide a summary of your motivations for Adyen and this role.",
+            "Could you please provide an estimate of your preferred annual base salary?",
+            "Acknowledge/Confirm",
+            "At Adyen, we strive to create an accessible and inclusive experience for all candidates.\n\nPlease let our team know if you need any adjustments to the recruitment process to make it more accessible and"
+          ]
+        },
+        {
+          "frameId": 8,
+          "eligible": false,
+          "hasFileInput": false,
+          "fieldCount": 0,
+          "sampleLabels": []
+        }
+      ],
+      "panelStatus": "Applied 3 fields. Resume attached (ada-lovelace-smoke.pdf). Review fields on the page and click Submit yourself.",
+      "panelError": "",
+      "frameReadbacks": [
+        {
+          "url": "job-boards.greenhouse.io",
+          "filledCount": 5,
+          "filled": [
+            {
+              "name": "first_name",
+              "value": "Ada"
+            },
+            {
+              "name": "last_name",
+              "value": "Lovelace"
+            },
+            {
+              "name": "email",
+              "value": "ada.test@example.com"
+            },
+            {
+              "name": "phone",
+              "value": "4155550199"
+            },
+            {
+              "name": "question_60963028[]",
+              "value": "595049549"
+            }
+          ],
+          "files": [
+            {
+              "name": "cover_letter",
+              "attachedName": null,
+              "size": 0
+            }
+          ]
+        }
+      ],
+      "submitted": false,
+      "outcome": "FILLED_WITHOUT_SUBMIT"
+    },
+    {
+      "name": "Custom-Domain Greenhouse Embed (Stripe)",
+      "platform": "greenhouse_embed",
+      "url": "https://job-boards.greenhouse.io/embed/job_app?for=stripe&token=8138044",
+      "pageInspection": {
+        "title": "Job Application for Account Executive, AI Sales at Stripe",
+        "hasCaptchaWidget": false,
+        "hasSignInWall": false,
+        "fileInputCount": 2,
+        "inputCount": 61
+      },
+      "probeSummary": [
+        {
+          "frameId": 0,
+          "eligible": true,
+          "hasFileInput": true,
+          "fieldCount": 37,
+          "sampleLabels": [
+            "First Name",
+            "Last Name",
+            "Email",
+            "Phone",
+            "Who is your current or previous employer?",
+            "What is your current or previous job title?",
+            "Australia",
+            "Belgium"
+          ]
+        }
+      ],
+      "panelStatus": "Applied 4 fields. Resume attached (ada-lovelace-smoke.pdf). Review fields on the page and click Submit yourself.",
+      "panelError": "",
+      "frameReadbacks": [
+        {
+          "url": "job-boards.greenhouse.io",
+          "filledCount": 35,
+          "filled": [
+            {
+              "name": "first_name",
+              "value": "Ada"
+            },
+            {
+              "name": "last_name",
+              "value": "Lovelace"
+            },
+            {
+              "name": "email",
+              "value": "ada.test@example.com"
+            },
+            {
+              "name": "phone",
+              "value": "4155550199"
+            },
+            {
+              "name": "question_68660103[]",
+              "value": "748604402"
+            },
+            {
+              "name": "question_68660103[]",
+              "value": "748604403"
+            },
+            {
+              "name": "question_68660103[]",
+              "value": "748604404"
+            },
+            {
+              "name": "question_68660103[]",
+              "value": "748604405"
+            }
+          ],
+          "files": [
+            {
+              "name": "cover_letter",
+              "attachedName": null,
+              "size": 0
+            }
+          ]
+        }
+      ],
+      "submitted": false,
+      "outcome": "FILLED_WITHOUT_SUBMIT"
+    },
+    {
+      "name": "Lever (Palantir)",
+      "platform": "lever",
+      "url": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd/apply",
+      "pageInspection": {
+        "title": "Palantir Technologies - Administrative Business Partner",
+        "hasCaptchaWidget": true,
+        "hasSignInWall": false,
+        "fileInputCount": 1,
+        "inputCount": 77
+      },
+      "probeSummary": [
+        {
+          "frameId": 0,
+          "eligible": true,
+          "hasFileInput": true,
+          "fieldCount": 53,
+          "sampleLabels": [
+            "Full name✱",
+            "Email✱",
+            "Phone",
+            "Current location ✱No location found. Try entering a different locationLoading",
+            "Current company",
+            "LinkedIn URL",
+            "GitHub URL",
+            "Portfolio URL"
+          ]
+        },
+        {
+          "frameId": 16,
+          "eligible": false,
+          "hasFileInput": false,
+          "fieldCount": 0,
+          "sampleLabels": []
+        }
+      ],
+      "panelStatus": "Applied 6 fields. Resume attached (ada-lovelace-smoke.pdf). Review fields on the page and click Submit yourself.",
+      "panelError": "",
+      "frameReadbacks": [
+        {
+          "url": "jobs.lever.co",
+          "filledCount": 49,
+          "filled": [
+            {
+              "name": "name",
+              "value": "Ada Lovelace"
+            },
+            {
+              "name": "email",
+              "value": "ada.test@example.com"
+            },
+            {
+              "name": "phone",
+              "value": "415-555-0199"
+            },
+            {
+              "name": "location",
+              "value": "San Francisco, CA"
+            },
+            {
+              "name": "urls[LinkedIn]",
+              "value": "https://www.linkedin.com/in/example-cand"
+            },
+            {
+              "name": "urls[GitHub]",
+              "value": "https://github.com/example-candidate"
+            },
+            {
+              "name": "cards[a69a985a-eae9-4c14-90fb-b5a4b891523e][field0]",
+              "value": "English (ENG)"
+            },
+            {
+              "name": "cards[a69a985a-eae9-4c14-90fb-b5a4b891523e][field0]",
+              "value": "Spanish (SPA)"
+            }
+          ],
+          "files": [
+            {
+              "name": "resume",
+              "attachedName": "ada-lovelace-smoke.pdf",
+              "size": 636
+            }
+          ]
+        }
+      ],
+      "submitted": false,
+      "outcome": "FILLED_WITHOUT_SUBMIT"
+    },
+    {
+      "name": "Ashby (1Password)",
+      "platform": "ashby",
+      "url": "https://jobs.ashbyhq.com/1password/3f2190c2-e843-43a9-9037-dc6c46e67912/application",
+      "pageInspection": {
+        "title": "Senior Manager, Technical Talent Acquisition @ 1Password",
+        "hasCaptchaWidget": true,
+        "hasSignInWall": false,
+        "fileInputCount": 2,
+        "inputCount": 76
+      },
+      "probeSummary": [
+        {
+          "frameId": 0,
+          "eligible": true,
+          "hasFileInput": true,
+          "fieldCount": 20,
+          "sampleLabels": [
+            "Full Name",
+            "Pronouns",
+            "Email",
+            "Phone Number",
+            "Start typing...",
+            "Current Company",
+            "LinkedIn URL",
+            "X (formerly Twitter) URL"
+          ]
+        },
+        {
+          "frameId": 26,
+          "eligible": false,
+          "hasFileInput": false,
+          "fieldCount": 0,
+          "sampleLabels": []
+        }
+      ],
+      "panelStatus": "Applied 5 fields. Resume attached (ada-lovelace-smoke.pdf). Review fields on the page and click Submit yourself.",
+      "panelError": "",
+      "frameReadbacks": [
+        {
+          "url": "jobs.ashbyhq.com",
+          "filledCount": 57,
+          "filled": [
+            {
+              "name": "_systemfield_name",
+              "value": "Ada Lovelace"
+            },
+            {
+              "name": "3baf39f5-d69a-45aa-b410-2eb52aff4c77",
+              "value": "415-555-0199"
+            },
+            {
+              "name": "6910628f-4c4f-4d60-8e94-dfa66008702c",
+              "value": "https://www.linkedin.com/in/example-cand"
+            },
+            {
+              "name": "67eeef3b-a27d-4fac-a43e-f751a7b3d18f",
+              "value": "on"
+            },
+            {
+              "name": "44212aca-2201-4111-887c-aad270a2fdfe_86bac65c-a133-4fbf-a779-fdf1aa2dc7f4",
+              "value": "on"
+            },
+            {
+              "name": "44212aca-2201-4111-887c-aad270a2fdfe_86bac65c-a133-4fbf-a779-fdf1aa2dc7f4",
+              "value": "on"
+            },
+            {
+              "name": "44212aca-2201-4111-887c-aad270a2fdfe_86bac65c-a133-4fbf-a779-fdf1aa2dc7f4",
+              "value": "on"
+            },
+            {
+              "name": "44212aca-2201-4111-887c-aad270a2fdfe_86bac65c-a133-4fbf-a779-fdf1aa2dc7f4",
+              "value": "on"
+            }
+          ],
+          "files": [
+            {
+              "name": "",
+              "attachedName": "ada-lovelace-smoke.pdf",
+              "size": 636
+            },
+            {
+              "name": "_systemfield_resume",
+              "attachedName": null,
+              "size": 0
+            }
+          ]
+        }
+      ],
+      "submitted": false,
+      "outcome": "FILLED_WITHOUT_SUBMIT"
+    },
+    {
+      "name": "Workday (NVIDIA Public Board)",
+      "platform": "workday",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+      "finalUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+      "pageInspection": {
+        "title": "Search for Jobs",
+        "hasCaptchaWidget": false,
+        "hasSignInWall": false,
+        "fileInputCount": 0,
+        "inputCount": 0
+      },
+      "probeSummary": [
+        {
+          "frameId": 0,
+          "eligible": true,
+          "hasFileInput": false,
+          "fieldCount": 0,
+          "sampleLabels": []
+        }
+      ],
+      "panelStatus": "Applied 0 fields. Review fields on the page and click Submit yourself.",
+      "panelError": "",
+      "frameReadbacks": [],
+      "submitted": false,
+      "outcome": "NO_FIELDS_FILLED"
+    }
+  ],
+  "ollamaLive": {
+    "tags": {
+      "ok": true,
+      "data": {
+        "models": [
+          "qwen2.5:3b",
+          "llama3.2:3b"
+        ]
+      }
+    },
+    "testConn": {
+      "ok": true,
+      "data": {
+        "latencyMs": 2
+      }
+    }
+  }
+}

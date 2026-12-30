@@ -1,0 +1,50 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<section id="download" class="py-20 md:py-28">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-4">Install LangHire Local Co-Pilot</h2>
+      <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+        Free, open source, and 100% local in Chrome. Works offline for profile fill and Q&amp;A reuse, with optional BYO-LLM or local Ollama drafting.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+      <div class="card text-center hover:shadow-md transition-shadow">
+        <h3 class="text-lg font-bold mb-2">Release Archive (.zip)</h3>
+        <p class="text-sm text-muted-foreground mb-5">
+          Download the verified Manifest V3 release package from GitHub Releases and load it in Chrome Developer Mode.
+        </p>
+        <a
+          href="https://github.com/dja0086/langhire-local-copilot/releases/latest"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary w-full text-xs"
+        >
+          Download v0.1.0 from GitHub
+        </a>
+      </div>
+
+      <div class="card text-center hover:shadow-md transition-shadow">
+        <h3 class="text-lg font-bold mb-2">Build from Source</h3>
+        <p class="text-sm text-muted-foreground mb-5">
+          Inspect the full TypeScript source, run the manifest/unit/Playwright E2E tests, and build <code>dist/</code> locally.
+        </p>
+        <a
+          href="https://github.com/dja0086/langhire-local-copilot"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-secondary w-full text-xs"
+        >
+          View Source on GitHub
+        </a>
+      </div>
+    </div>
+
+    <p class="text-center text-xs text-muted-foreground mt-8 max-w-lg mx-auto">
+      Read the full <a href={`${base}/privacy/`} class="text-primary hover:underline">zero-telemetry privacy policy</a> before installing.
+    </p>
+  </div>
+</section>

@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Privacy - LangHire"
+  description="LangHire Local Co-Pilot runs locally in your browser with zero telemetry, zero analytics, and encrypted local storage for optional AI keys."
+>
+  <article class="max-w-3xl mx-auto px-6 py-16">
+    <h1 class="text-4xl font-extrabold tracking-tight mb-8">Privacy</h1>
+
+    <div class="prose prose-lg max-w-none prose-headings:font-bold prose-headings:text-foreground prose-p:text-foreground/90 prose-p:leading-relaxed">
+      <p>
+        LangHire Local Co-Pilot is a local-first Chrome extension. Your profile, resumes, saved jobs, and Q&amp;A library stay inside your browser profile.
+      </p>
+
+      <h2>What stays inside your browser</h2>
+      <ul>
+        <li><strong>Profile, resumes, jobs, boards, and Q&amp;A bank:</strong> stored locally in browser IndexedDB (<code>langhire_db</code>). Resume PDF parsing runs 100% locally in your browser.</li>
+        <li><strong>Optional AI API keys:</strong> stored locally in <code>chrome.storage.local</code> encrypted with AES-256-GCM (derived from your passphrase via PBKDF2-SHA256) unless you explicitly opt into convenience mode.</li>
+        <li><strong>Active session state:</strong> kept in memory-only <code>chrome.storage.session</code> restricted to trusted extension contexts and automatically locked after idle timeout.</li>
+      </ul>
+
+      <h2>Network requests made by the extension</h2>
+      <ul>
+        <li><strong>Public ATS board sync:</strong> read-only requests to public job board JSON feeds (<code>boards-api.greenhouse.io</code>, <code>api.lever.co</code>, <code>api.ashbyhq.com</code>) only for company boards you subscribe to.</li>
+        <li><strong>Optional BYO-LLM drafting:</strong> only when you explicitly click "Draft Unmapped Questions with AI" or "Test Connection" does the extension contact the single AI provider you configured (OpenAI, Anthropic, Google Gemini, OpenRouter, or a local loopback server on <code>localhost</code> / <code>127.0.0.1</code>). Prompts include only unmapped question labels, a job description excerpt, and non-contact career context (headline, summary, work history, education, skills, work authorization). Contact details (email, phone, street address) are excluded from AI prompts.</li>
+        <li><strong>Human-only submissions:</strong> LangHire never runs background scraping on LinkedIn, never reads session cookies, and never clicks Submit on any job application.</li>
+      </ul>
+
+      <h2>Deleting your data</h2>
+      <p>
+        You can export a local CSV or JSON backup, reset your encrypted vault, or uninstall the extension at any time to remove all locally stored extension data from your browser profile.
+      </p>
+
+      <h2>No telemetry</h2>
+      <p>
+        Neither the LangHire Local Co-Pilot extension nor this documentation site (<code>dja0086.github.io/langhire-local-copilot</code>) collects analytics, cookies, crash reports, tracking pixels, or usage telemetry.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

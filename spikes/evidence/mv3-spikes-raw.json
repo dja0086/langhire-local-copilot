@@ -1,0 +1,317 @@
+{
+  "executedAt": "2026-12-30T18:43:35.235Z",
+  "chromiumExecutable": "<ms-playwright>/chromium-1248/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+  "spikeC_and_pdfjsCsp": {
+    "pdfParseResultText": "Resumes stored: 1 | Last PDF chars: 147 | Vault: locked",
+    "extractedProfileEmail": "ada.lovelace@example.com",
+    "cspOrPageErrorsCount": 0,
+    "cspOrPageErrors": [],
+    "gestureAfterAwaitRejected": {
+      "threw": true,
+      "error": "This function must be called during a user gesture"
+    },
+    "reactiveActiveTabStatus": "Tab: boards.greenhouse.io | Perm: prompt",
+    "productionLoopbackRefusal": "Open a supported https:// ATS application tab first.",
+    "syncFillGestureResult": {
+      "requestedOrigins": [
+        "https://boards.greenhouse.io/*"
+      ],
+      "hadUserActivationAtCall": true
+    },
+    "swPanelBehaviorAndSession": {
+      "openPanelOnActionClick": true,
+      "sessionReadBack": "trusted-only"
+    }
+  },
+  "spikeA_linkedinCapture": {
+    "externalRedirectCapture": {
+      "applyUrl": "https://boards.greenhouse.io/stripe/jobs/555",
+      "atsPlatform": "greenhouse",
+      "canonicalUrl": "https://www.linkedin.com/jobs/view/4123456789/",
+      "company": "Stripe",
+      "descriptionText": "Build reliable payment infrastructure.\n    Adversarial body link: Fake Apply Link",
+      "isPartial": false,
+      "location": "San Francisco, CA (Hybrid)",
+      "title": "Staff Systems Engineer"
+    },
+    "easyApplyCapture": {
+      "applyUrl": null,
+      "atsPlatform": "linkedin_reference",
+      "canonicalUrl": "https://www.linkedin.com/jobs/view/4987654321/",
+      "company": "Linear",
+      "descriptionText": "Craft fast software. Learn more at our blog.",
+      "isPartial": false,
+      "location": "Remote",
+      "title": "Staff Engineer"
+    },
+    "closedShadowToastFromPageWorld": {
+      "hostExists": true,
+      "pageCanSeeShadowRoot": false
+    },
+    "contentScriptAclBlock": {
+      "resp": {
+        "error": {
+          "code": "UNAUTHORIZED_SENDER",
+          "message": "Privileged Service Worker calls are restricted to trusted extension pages."
+        },
+        "ok": false
+      },
+      "sessionErr": "Access to storage is not allowed from this context.",
+      "sessionGetBlocked": true
+    }
+  },
+  "spikeB_multiFrameAtsAndPdf": {
+    "metrics": {
+      "framesSummary": [
+        {
+          "frameId": 0,
+          "origin": "http://127.0.0.1:50668",
+          "eligible": true,
+          "hasFileInput": false,
+          "fieldLabels": [
+            "Phone",
+            "What is your desired salary range?"
+          ]
+        },
+        {
+          "frameId": 8,
+          "origin": "http://localhost:50667",
+          "eligible": true,
+          "hasFileInput": true,
+          "fieldLabels": [
+            "First Name",
+            "Last Name",
+            "Email",
+            "Country",
+            "Why do you want to work here?",
+            "Are you legally authorized to work?"
+          ]
+        }
+      ],
+      "topWrite": {
+        "appliedCount": 2,
+        "needsManualFids": []
+      },
+      "childWrite": {
+        "appliedCount": 5,
+        "needsManualFids": []
+      },
+      "uploadResult": {
+        "attached": true
+      },
+      "uploadedBytes": 4194337,
+      "chunksSent": 9,
+      "uploadMs": 69
+    },
+    "hostDomState": {
+      "phone": "415-555-0199",
+      "salary": "$220,000",
+      "ccUntouched": true,
+      "otpUntouched": true,
+      "events": {
+        "inputs": 2,
+        "changes": 2,
+        "submitClicks": 0
+      }
+    },
+    "iframeDomState": {
+      "firstName": "Ada",
+      "lastName": "Lovelace",
+      "email": "ada@example.com",
+      "country": "US",
+      "workAuthYesChecked": true,
+      "ssnUntouched": true,
+      "bankUntouched": true,
+      "pwdUntouched": true,
+      "hiddenUntouched": true,
+      "ghostUntouched": true,
+      "fileInputCount": 1,
+      "events": {
+        "inputs": 6,
+        "changes": 7,
+        "submitClicks": 0,
+        "sneakyComboClicks": 0,
+        "resumeName": "ada-lovelace-4mb.pdf",
+        "resumeBytes": 4194337
+      }
+    }
+  },
+  "spikeD_sixProviderWireChecks": {
+    "vaultWrongPassphraseRejected": {
+      "ok": false,
+      "error": {
+        "code": "INVALID_PASSPHRASE",
+        "message": "Invalid vault passphrase."
+      }
+    },
+    "vaultCorrectPassphraseOpened": {
+      "ok": true,
+      "data": {
+        "isOpen": true,
+        "configuredProviders": [
+          "anthropic",
+          "gemini",
+          "openai",
+          "openrouter",
+          "openai_compatible"
+        ]
+      }
+    },
+    "providerChecks": {
+      "openai": {
+        "ok": true,
+        "data": {
+          "answers": [
+            {
+              "fid": "why-field",
+              "frameId": 1,
+              "value": "I enjoy building reliable distributed systems at scale.",
+              "confidence": "high"
+            }
+          ],
+          "usage": {
+            "inputTokens": 410,
+            "outputTokens": 52,
+            "estCostUsd": 0.000093
+          }
+        }
+      },
+      "anthropic": {
+        "ok": true,
+        "data": {
+          "answers": [
+            {
+              "fid": "why-field",
+              "frameId": 1,
+              "value": "I enjoy building reliable distributed systems at scale.",
+              "confidence": "high"
+            }
+          ],
+          "usage": {
+            "inputTokens": 380,
+            "outputTokens": 48,
+            "estCostUsd": 0.000496
+          }
+        }
+      },
+      "gemini": {
+        "ok": true,
+        "data": {
+          "answers": [
+            {
+              "fid": "why-field",
+              "frameId": 1,
+              "value": "I enjoy building reliable distributed systems at scale.",
+              "confidence": "high"
+            }
+          ],
+          "usage": {
+            "inputTokens": 390,
+            "outputTokens": 44,
+            "estCostUsd": 0.000057
+          }
+        }
+      },
+      "openrouter": {
+        "ok": true,
+        "data": {
+          "answers": [
+            {
+              "fid": "why-field",
+              "frameId": 1,
+              "value": "I enjoy building reliable distributed systems at scale.",
+              "confidence": "high"
+            }
+          ],
+          "usage": {
+            "inputTokens": 360,
+            "outputTokens": 40,
+            "estCostUsd": 0
+          }
+        }
+      },
+      "openai_compatible": {
+        "ok": true,
+        "data": {
+          "answers": [
+            {
+              "fid": "why-field",
+              "frameId": 1,
+              "value": "I enjoy building reliable distributed systems at scale.",
+              "confidence": "high"
+            }
+          ],
+          "usage": {
+            "inputTokens": 360,
+            "outputTokens": 40,
+            "estCostUsd": 0
+          }
+        }
+      },
+      "ollama_ok": {
+        "ok": true,
+        "data": {
+          "answers": [
+            {
+              "fid": "why-field",
+              "frameId": 1,
+              "value": "I enjoy building reliable distributed systems at scale.",
+              "confidence": "high"
+            }
+          ],
+          "usage": {
+            "inputTokens": 350,
+            "outputTokens": 38,
+            "estCostUsd": 0
+          }
+        }
+      },
+      "ollama_403": {
+        "ok": false,
+        "error": {
+          "code": "OLLAMA_ORIGIN_403",
+          "message": "Ollama rejected chrome-extension:// origin (HTTP 403). Set OLLAMA_ORIGINS=\"chrome-extension://*\" and restart Ollama."
+        }
+      }
+    },
+    "testConnOpenAi": {
+      "ok": true,
+      "data": {
+        "latencyMs": 2
+      }
+    },
+    "testConnOllama403": {
+      "ok": false,
+      "error": {
+        "code": "OLLAMA_ORIGIN_403",
+        "message": "Ollama rejected chrome-extension:// origin (HTTP 403). Set OLLAMA_ORIGINS=\"chrome-extension://*\" and restart Ollama."
+      }
+    },
+    "ollamaTagsOk": {
+      "ok": true,
+      "data": {
+        "models": [
+          "llama3.2:latest",
+          "qwen2.5:7b"
+        ]
+      }
+    },
+    "ollamaTags403": {
+      "ok": false,
+      "error": {
+        "code": "OLLAMA_ORIGIN_403",
+        "message": "Ollama rejected chrome-extension:// origin (HTTP 403). Set OLLAMA_ORIGINS=\"chrome-extension://*\" and restart Ollama."
+      }
+    },
+    "wireAudit": {
+      "extensionOriginSeen": "chrome-extension://mkchpedgkhchnbgchkcljfbofjenabfe",
+      "anthropicBrowserAccessHeader": "true",
+      "anthropicVersionHeader": "2023-06-01",
+      "geminiKeyInHeader": true,
+      "geminiKeyInQueryString": false,
+      "openaiJsonSchemaEnforced": true,
+      "ollamaOriginSeen": "chrome-extension://mkchpedgkhchnbgchkcljfbofjenabfe",
+      "piiContactInfoLeakedInAnyPrompt": false
+    }
+  }
+}

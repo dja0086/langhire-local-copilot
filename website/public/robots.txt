@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dja0086.github.io/langhire-local-copilot/sitemap-index.xml

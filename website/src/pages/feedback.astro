@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const feedbackLinks = [
+  {
+    title: 'Feature Request',
+    description: 'Suggest a new ATS platform, filter option, or side-panel workflow.',
+    href: 'https://github.com/dja0086/langhire-local-copilot/issues/new?labels=enhancement&title=Feature%20Request%3A%20',
+  },
+  {
+    title: 'Bug Report',
+    description: 'Report a broken ATS field selector, PDF parse issue, or extension bug.',
+    href: 'https://github.com/dja0086/langhire-local-copilot/issues/new?labels=bug&title=Bug%3A%20',
+  },
+  {
+    title: 'General Feedback',
+    description: 'Share questions, ideas, or workflow notes with maintainers.',
+    href: 'https://github.com/dja0086/langhire-local-copilot/issues/new?title=Feedback%3A%20',
+  },
+];
+---
+
+<BaseLayout
+  title="Feedback - LangHire Local Co-Pilot"
+  description="Share feedback, request features, or report bugs for LangHire Local Co-Pilot directly on GitHub Issues."
+>
+  <section class="max-w-2xl mx-auto px-6 py-16">
+    <h1 class="text-4xl font-extrabold tracking-tight mb-2">Feedback</h1>
+    <p class="text-lg text-muted-foreground mb-10">
+      Choose a category below to open a pre-filled issue on GitHub. No client-side tokens or third-party forms are used.
+    </p>
+
+    <div class="space-y-4">
+      {feedbackLinks.map((item) => (
+        <a
+          href={item.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="card block hover:border-primary transition-all"
+        >
+          <h2 class="text-base font-bold text-foreground mb-1">{item.title}</h2>
+          <p class="text-sm text-muted-foreground">{item.description}</p>
+        </a>
+      ))}
+    </div>
+
+    <div class="mt-8 text-center">
+      <p class="text-sm text-muted-foreground">
+        Browse existing issues on
+        <a
+          href="https://github.com/dja0086/langhire-local-copilot/issues"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-primary font-semibold hover:underline"
+        >
+          GitHub Issues
+        </a>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

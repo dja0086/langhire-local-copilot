@@ -1,0 +1,53 @@
+---
+const steps = [
+  {
+    number: '1',
+    title: 'Capture or Subscribe',
+    description: 'Save any LinkedIn listing on explicit click (Alt+Shift+L or right-click) or follow 273 verified public Greenhouse, Lever, and Ashby boards.',
+    icon: '<svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>',
+    color: 'bg-blue-50 text-blue-600',
+  },
+  {
+    number: '2',
+    title: 'Review-Fill Locally',
+    description: 'Open an external ATS application and click Fill This Page. Stage A matches your local profile, PDF resume, and Q&A bank deterministically before optional BYO-LLM drafting.',
+    icon: '<svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg>',
+    color: 'bg-primary/10 text-primary',
+  },
+  {
+    number: '3',
+    title: 'You Click Submit',
+    description: 'Inspect every pre-filled field and drafted screening answer in the Side Panel, edit anything you want, and click the ATS Submit button yourself.',
+    icon: '<svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>',
+    color: 'bg-purple-50 text-purple-600',
+  },
+];
+---
+
+<section id="how-it-works" class="py-20 md:py-28 bg-secondary">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-4">How It Works</h2>
+      <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+        Zero background LinkedIn scraping. Zero silent submissions. Full local control.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      {steps.map((step, i) => (
+        <div class="relative text-center">
+          <div class={`inline-flex items-center justify-center w-16 h-16 rounded-2xl mb-6 ${step.color}`}>
+            <Fragment set:html={step.icon} />
+          </div>
+          <h3 class="text-xl font-bold mb-3">{step.title}</h3>
+          <p class="text-muted-foreground leading-relaxed">{step.description}</p>
+          {i < steps.length - 1 && (
+            <div class="hidden md:block absolute top-8 -right-4 w-8 text-border">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-8 h-8"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          )}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
