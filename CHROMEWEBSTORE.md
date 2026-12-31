@@ -11,19 +11,21 @@ LangHire Local Co-Pilot
 Save LinkedIn job listings on click, follow public company job boards, and review-fill external applications locally in your browser.
 
 **Detailed Description**
-LangHire Local Co-Pilot helps job seekers organize open roles and speed up repetitive application forms while keeping all personal data on their own device.
+Organize open job roles and review-fill repetitive application forms locally in your Chrome side panel while keeping your personal data on your own device.
 
-Save jobs as you browse LinkedIn with a single click or keyboard shortcut, or follow open roles directly from supported company job boards (Greenhouse, Lever, and Ashby). Store up to five PDF resumes locally, reuse saved answers to common screening questions, and optionally connect your own AI provider key or local model to draft answers for remaining open-ended questions.
+Save job listings with a single click or keyboard shortcut as you browse, or follow open roles directly from supported public company job boards. Store up to five PDF resumes locally, reuse saved answers to common screening questions, and optionally connect your own AI provider key or local model server to draft answers for remaining open-ended questions.
 
-How to use:
+HOW TO USE
 1. Click the toolbar icon to open the side panel and upload your resume PDF to pre-fill your local profile.
-2. Subscribe to companies from the built-in starter directory or right-click any job page and choose Save Job to LangHire (Alt+Shift+L).
-3. Open a company application page on Greenhouse, Lever, Ashby, Workday, iCIMS, or SmartRecruiters and click Fill This Page.
-4. Review every pre-filled field and any suggested answers in the side panel, then click the page's own Submit button yourself. LangHire never clicks Submit automatically.
+2. Subscribe to companies from the built-in public board directory, or right-click any job page and choose Save Job to LangHire (Alt+Shift+L).
+3. Open a supported external application form and click Fill This Page.
+4. Review every pre-filled field and suggested answer in the side panel, then click the page's own Submit button yourself. LangHire never clicks Submit automatically.
 
-Privacy first: Your profile, resumes, saved jobs, and question bank stay on your computer. LangHire runs zero analytics, zero tracking scripts, and zero developer backend servers. Data only leaves your browser if you optionally connect your own AI provider key to draft answers for unmapped screening questions, and contact details (email, phone, street address) are excluded from AI prompts.
+PRIVACY
+Your profile, resumes, saved jobs, and question bank stay on your device. LangHire runs zero analytics, zero tracking scripts, and zero developer backend servers. Data only leaves your browser when you optionally request AI-drafted answers using your own provider key, and contact details (email, phone, street address) are excluded from AI prompts.
 
-Support and bug reports: https://github.com/dja0086/langhire-local-copilot/issues
+SUPPORT
+Report bugs or request features at https://github.com/dja0086/langhire-local-copilot/issues
 
 **Category**
 Productivity
@@ -97,7 +99,8 @@ English
 
 | Version | Date | Changes | Status |
 | :--- | :--- | :--- | :--- |
-| 0.1.0 | 2026-12-30 | Initial Manifest V3 local-first release with narrow 6-ATS optional host permissions (no wildcard `https://*/*`), verified 1280x800 and 440x280 store PNG assets, and audited `release/langhire-local-copilot-v0.1.0.zip` | Ready for upload |
+| 0.1.0 | 2026-12-30 | Initial Manifest V3 local-first release with narrow 6-ATS optional host permissions (no wildcard `https://*/*`), verified 1280x800 and 440x280 store PNG assets, and audited `release/langhire-local-copilot-v0.1.0.zip` | Rejected (Yellow Argon keyword spam on ATS brand list) |
+| 0.1.0 (listing fix) | 2026-12-31 | Removed third-party ATS/platform brand lists from Store Listing Description to resolve automated Yellow Argon rejection; no package changes required | Ready for resubmission |
 
 ## Review Notes
 
